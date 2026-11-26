@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://emt.habilmind.net/sitemap.xml
